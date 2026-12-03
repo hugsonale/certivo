@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "edge-conditions",
+  "version": "0.1.0",
+  "note": "Values are planning choices by Claude, NOT taken from ML section 2.2/2.3 (not seen). Align them when that text is available. They are conditions, not accuracy targets.",
+  "fps": 30,
+  "keyframe_interval_frames": 60,
+  "conditions": [
+    {"id": "clean"},
+    {"id": "codec_vp8",   "codec": "vp8",  "bitrate_kbps": [600]},
+    {"id": "codec_h264",  "codec": "h264", "bitrate_kbps": [600]},
+    {"id": "codec_vp9",   "codec": "vp9",  "bitrate_kbps": [600]},
+    {"id": "br_high",     "codec": "h264", "bitrate_kbps": [1500]},
+    {"id": "br_low",      "codec": "h264", "bitrate_kbps": [250], "height": 240},
+    {"id": "br_drop",     "codec": "h264", "bitrate_kbps": [1500, 250], "switch_at": 0.5},
+    {"id": "loss_1",      "codec": "h264", "bitrate_kbps": [600], "loss": 0.01, "burst": 3},
+    {"id": "loss_3",      "codec": "h264", "bitrate_kbps": [600], "loss": 0.03, "burst": 3},
+    {"id": "loss_5",      "codec": "h264", "bitrate_kbps": [600], "loss": 0.05, "burst": 3},
+    {"id": "loss_10",     "codec": "h264", "bitrate_kbps": [600], "loss": 0.10, "burst": 3},
+    {"id": "light_dim",   "codec": "h264", "bitrate_kbps": [600], "lighting": "dim"},
+    {"id": "light_bright","codec": "h264", "bitrate_kbps": [600], "lighting": "bright"},
+    {"id": "light_noisy", "codec": "h264", "bitrate_kbps": [600], "lighting": "noisy"},
+    {"id": "combo_good",  "codec": "h264", "bitrate_kbps": [1500]},
+    {"id": "combo_poor",  "codec": "vp8",  "bitrate_kbps": [250], "height": 240, "loss": 0.05, "burst": 3, "lighting": "dim"}
+  ]
+}

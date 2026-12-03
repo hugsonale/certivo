@@ -1,0 +1,9 @@
+# Generated clips and work files must never be committed (P0-30 rule: data never goes in git).
+out/
+_work/
+*.mkv
+*.mp4
+*.webm
+*.y4m
+__pycache__/
+.pytest_cache/

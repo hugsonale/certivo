@@ -1,0 +1,15 @@
+{
+  "_comment": "Licence guard for P0-31. A dataset may enter the edge benchmark only if allowed is true. To change a line, edit this file in a pull request so the change is reviewed. Source of truth: docs/data/DATASET_REGISTER.md",
+  "datasets": {
+    "SYNTHETIC-HARNESS-TEST": {"allowed": true,  "why": "Generated test patterns with no people. Only for testing the harness itself."},
+    "DS-OWN-01": {"allowed": true,  "why": "Certivo consented collection (needs the protocol preconditions met before any real recording)."},
+    "DS-01": {"allowed": false, "why": "DeepSpeak: needs a signed commercial licence first."},
+    "DS-02": {"allowed": false, "why": "DFDC: terms not yet read."},
+    "DS-03": {"allowed": false, "why": "Deepfake-Eval-2024: evaluation only, and only after the solicitor answers the share-alike and UK GDPR questions."},
+    "DS-04": {"allowed": false, "why": "FaceForensics++: non-commercial research only."},
+    "DS-05": {"allowed": false, "why": "Celeb-DF v2: terms not read; no consent from the people shown."},
+    "DS-06": {"allowed": false, "why": "DeeperForensics-1.0: non-commercial research only."},
+    "DS-07": {"allowed": false, "why": "FakeAVCeleb: non-commercial research only."},
+    "DS-08": {"allowed": false, "why": "FFHQ: non-commercial, share-alike, stills only."}
+  }
+}
